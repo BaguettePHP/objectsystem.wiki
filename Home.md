@@ -21,7 +21,7 @@ final class Book
 }
 ```
 
-This code can be converted as follows.
+You can write this code instead of as follows.
 
 ```php
 <?php
