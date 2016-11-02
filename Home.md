@@ -44,7 +44,7 @@ final class Book
         'lang'    => 'enum',
     ];
 
-    protected static $property_types = [
+    protected static $enum_values = [
         'lang' => ['en', 'fr', 'zh', 'ru', 'es', 'ar'],
     ];
 }
